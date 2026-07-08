@@ -1,0 +1,34 @@
+# ===============================
+# Frontend (Next.js)
+# ===============================
+node_modules/
+.next/
+out/
+.env.local
+.env.production
+.env.development
+
+# ===============================
+# Backend (Node / Express)
+# ===============================
+backend/node_modules/
+backend/.env
+backend/uploads/
+
+# ===============================
+# General / System
+# ===============================
+.env
+*.exe
+vmlogs/
+logs/
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Package managers
+# ===============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
